@@ -172,9 +172,10 @@
 
             for (let i = 2; i <= 36; i++) {
 
-                const imagePath = i <= 33
-                    ? `images/gallery/computer-lab/computer_lab_activity(${i}).jpg`
-                    : `images/gallery/computer-lab/computer_lab_activity(${i}).PNG`;
+                const extension = i <= 33 ? "jpg" : "PNG";
+
+                const imagePath =
+                    `images/gallery/computer-lab/computer_lab_activity(${i}).${extension}`;
 
                 gallery.insertAdjacentHTML("beforeend", `
                     <div class="col-12 col-sm-6 col-lg-4">
@@ -187,7 +188,8 @@
                             <img
                                 src="${imagePath}"
                                 alt="Computer laboratory activity ${i}"
-                                loading="lazy">
+                                loading="lazy"
+                                onerror="this.parentElement.style.display='none';">
 
                             <span class="lab-photo-number">
                                 ${String(i).padStart(2, "0")}
