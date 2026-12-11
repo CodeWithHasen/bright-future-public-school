@@ -118,6 +118,6 @@ Designed and Developed by
 
 **Hasen Ali**
 
-Full Stack Developer
+Web Designer & Frontend Developer
 
-© 2026 Bright Future Public School | Designed by Hasen Ali
+© 2026 Bright Future Public School
